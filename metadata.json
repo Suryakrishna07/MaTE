@@ -1,0 +1,6 @@
+{
+  "name": "MaTE - Campus Food Delivery",
+  "description": "An AI-powered, responsive campus food delivery website for university hostels, offering smart filters, campus location mapping, group bill splitting, meal plans, festival specials, offline game, and an AI chat assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
